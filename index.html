@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="images.jpg" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>PHONE SHOP</title>
+</head>
+<body>
+<header class="header">
+    <div class="logo">PHONE<span>SHOP.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#brands">Brands</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-right">
+        <a href="#products" class="cart">Cart (<span id="cart-count">0</span>)</a>
+        <a href="#products" class="header-btn">Shop Now</a>
+    </div>
+</header>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="small-title">WELCOME TO PHONE SHOP</p>
+        <h1>Discover Your<br>Next <span>Smartphone.</span></h1>
+        <p>Find the latest smartphones with amazing prices and premium quality. Your perfect phone is waiting for you.</p>
+        <div class="hero-buttons">
+            <a href="#products" class="main-btn">Explore Products</a>
+            <a href="#about" class="second-btn">Learn More</a>
+        </div>
+        <div class="hero-info">
+            <div><h3>50+</h3><p>Products</p></div>
+            <div><h3>20+</h3><p>Brands</p></div>
+            <div><h3>1000+</h3><p>Customers</p></div>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=900" alt="Smartphone">
+    </div>
+</section>
+
+<section class="brands section" id="brands">
+    <p class="section-top">OUR PARTNERS</p>
+    <h2>Popular <span>Brands</span></h2>
+    <div class="brand-list">
+        <div>APPLE</div>
+        <div>SAMSUNG</div>
+        <div>XIAOMI</div>
+        <div>OPPO</div>
+        <div>VIVO</div>
+        <div>GOOGLE</div>
+    </div>
+</section>
+<section class="products section" id="products">
+    <p class="section-top">OUR COLLECTION</p>
+    <h2>Featured <span>Products</span></h2>
+    <p class="section-desc">Choose your favorite smartphone from our collection.</p>
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-image">
+                <span class="sale">-15%</span>
+                <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500" alt="iPhone">
+            </div>
+            <p class="category">APPLE</p>
+            <h3>iPhone 16 Pro Max</h3>
+            <p class="description">256GB / Natural Titanium</p>
+            <div class="price">$1199</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <span class="sale">NEW</span>
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500" alt="Samsung">
+            </div>
+            <p class="category">SAMSUNG</p>
+            <h3>Samsung Galaxy S25</h3>
+            <p class="description">256GB / Phantom Black</p>
+            <div class="price">$899</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <span class="sale">HOT</span>
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" alt="Xiaomi">
+            </div>
+            <p class="category">XIAOMI</p>
+            <h3>Xiaomi 15 Ultra</h3>
+            <p class="description">512GB / Black</p>
+            <div class="price">$999</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500" alt="iPhone">
+            </div>
+            <p class="category">APPLE</p>
+            <h3>iPhone 15 Pro</h3>
+            <p class="description">256GB / Blue Titanium</p>
+            <div class="price">$899</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=500" alt="Samsung">
+            </div>
+            <p class="category">SAMSUNG</p>
+            <h3>Galaxy Z Flip</h3>
+            <p class="description">256GB / Purple</p>
+            <div class="price">$799</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Phone">
+            </div>
+            <p class="category">GOOGLE</p>
+            <h3>Google Pixel 9</h3>
+            <p class="description">128GB / Black</p>
+            <div class="price">$699</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" alt="Phone">
+            </div>
+            <p class="category">OPPO</p>
+            <h3>Oppo Find X8</h3>
+            <p class="description">256GB / Silver</p>
+            <div class="price">$749</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500" alt="Phone">
+            </div>
+            <p class="category">VIVO</p>
+            <h3>Vivo X200 Pro</h3>
+            <p class="description">512GB / Blue</p>
+            <div class="price">$899</div>
+            <button class="buy-btn" onclick="addToCart()">Add To Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="banner">
+    <div>
+        <p>LIMITED OFFER</p>
+        <h2>Upgrade Your Phone.<br>Upgrade Your Life.</h2>
+        <a href="#products" class="main-btn">Shop Collection</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Phone">
+</section>
+
+<section class="categories section">
+    <p class="section-top">EXPLORE MORE</p>
+    <h2>Shop By <span>Category</span></h2>
+    <div class="category-grid">
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500" alt="Apple">
+            <h3>Apple Phones</h3>
+            <a href="#products">Explore Now →</a>
+        </div>
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500" alt="Samsung">
+            <h3>Samsung Phones</h3>
+            <a href="#products">Explore Now →</a>
+        </div>
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" alt="Xiaomi">
+            <h3>Android Phones</h3>
+            <a href="#products">Explore Now →</a>
+        </div>
+    </div>
+</section>
+
+<section class="features section">
+    <p class="section-top">WHY CHOOSE US</p>
+    <h2>Our <span>Advantages</span></h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3>Fast Delivery</h3>
+            <p>We deliver your favorite smartphone quickly and safely.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Original Products</h3>
+            <p>All our smartphones are original and high quality.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>Best Prices</h3>
+            <p>Enjoy amazing offers and affordable prices.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">04</div>
+            <h3>Customer Support</h3>
+            <p>Our team is always ready to help you.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=700" alt="Phone store">
+    </div>
+    <div class="about-content">
+        <p class="section-top">ABOUT OUR STORE</p>
+        <h2>Technology For<br>A <span>Better Future.</span></h2>
+        <p>PHONE SHOP is a modern online smartphone store. We provide a wide selection of smartphones with quality service and great prices.</p>
+        <p>Our mission is to make modern technology available to everyone.</p>
+        <a href="#contact" class="main-btn">Contact Us</a>
+    </div>
+</section>
+
+<section class="statistics section">
+    <div><h2>1000+</h2><p>Happy Customers</p></div>
+    <div><h2>50+</h2><p>Smartphones</p></div>
+    <div><h2>20+</h2><p>Popular Brands</p></div>
+    <div><h2>24/7</h2><p>Customer Support</p></div>
+</section>
+
+<section class="reviews section">
+    <p class="section-top">CUSTOMER FEEDBACK</p>
+    <h2>What People <span>Say</span></h2>
+    <div class="review-grid">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Amazing phone shop! Great products and beautiful service."</p>
+            <h3>Ali Karimov</h3>
+            <small>Happy Customer</small>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"I bought a new smartphone. The quality is excellent!"</p>
+            <h3>Azizbek Saidov</h3>
+            <small>Happy Customer</small>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Fast service, good prices and original products."</p>
+            <h3>Jasur Ahmedov</h3>
+            <small>Happy Customer</small>
+        </div>
+    </div>
+</section>
+
+<section class="newsletter section">
+    <p class="section-top">STAY CONNECTED</p>
+    <h2>Get Our <span>Latest Offers</span></h2>
+    <p>Subscribe to receive news, updates and special offers.</p>
+    <div class="subscribe">
+        <input type="email" placeholder="Enter your email">
+        <button onclick="subscribe()">Subscribe</button>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <p class="section-top">GET IN TOUCH</p>
+    <h2>Contact <span>Us</span></h2>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h3>Let's Talk About Your Next Phone.</h3>
+            <p>Have questions? Contact our team and we will help you.</p>
+            <p><b>Address:</b> Tashkent, Uzbekistan</p>
+            <p><b>Phone:</b> +998 70 075 70 71</p>
+            <p><b>Email:</b> info@phoneshop.com</p>
+        </div>
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message"></textarea>
+            <button onclick="sendMessage()">Send Message</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <h2>PHONE<span>SHOP.</span></h2>
+            <p>Your favorite destination for modern smartphones and technology.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <h3>Our Services</h3>
+            <a href="#products">Smartphones</a>
+            <a href="#products">New Arrivals</a>
+            <a href="#brands">Popular Brands</a>
+            <a href="#contact">Support</a>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>Tashkent, Uzbekistan</p>
+            <p>+998 70 075 70 71</p>
+            <p>info@phoneshop.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 PHONE SHOP</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
